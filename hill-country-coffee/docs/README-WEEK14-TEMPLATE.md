@@ -35,8 +35,8 @@ Update this section using your Week 13 MVP.
 ### Complete
 
 - [x] client content is added (mvp pages aproved content etc.)
-- [ ] responisve design is present
-- [ ] 
+- [x] responisve design is present
+- [x] brand theme is present
 
 ### In Progress
 
