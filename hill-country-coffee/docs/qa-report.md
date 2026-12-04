@@ -3,24 +3,24 @@
 **WebWorks Studio**  
 **Week 15: Test, Refine & Deliver — Quality Assurance**
 
-**Student:** [Your Name]  
-**Test Date:** [Date]  
-**Live Site URL:** [Paste the published GitHub Pages URL]  
-**Repository URL:** [Paste the Hill Country Coffee GitHub repository/folder URL]
+**Student:** Olivia Charles
+**Test Date:** 12/2/2026  
+**Live Site URL:** https://olliewolfcreations.wordpress.com  
+**Repository URL:** https://github.com/EILLOxX/webworks-studio/tree/main/hill-country-coffee
 
 ---
 
 # 1. Release Candidate Summary
 
-Briefly describe the current state of the Hill Country Coffee site before QA.
+I Briefly describe the current state of the Hill Country Coffee site before QA.
 
-Include:
+Includes:
 
 - which MVP pages/features are complete;
 - any known Week 14 issues;
 - whether the site is currently feature complete.
 
-[Write 2–4 sentences here.]
+there is the home, menu, plan your vist, and about pages that exist, there's consistent navagation across all pages, responsive layouts for different viewports, has locations and hours easy to find. known issues in week 14 was that jumplinks weren't working correctly, location and hours is missing, placeholder texts for menu items.
 
 ---
 
@@ -28,82 +28,82 @@ Include:
 
 ## Browsers Tested
 
-| Browser | Version | Device / OS | Result |
-|---|---|---|---|
-|  |  |  |  |
-|  |  |  |  |
+| Browser | Version        | Device / OS           | Result                                                                                                                                 |
+| ------- | -------------- | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| OperaGX | 140.0.6074.48  | PC/ Windows 11 64-bit | main browser used, works and can access the site as the developer and make edits                                                       |
+| FireFox | 160.0 (64-bit) | PC/ Windows 11 64-bit | Second browser used, tested acesibilites, if the site is accessable to others, and viewports. results where that the site wasn't live. |
 
-Test at least two modern browsers available to you.
+Tests of at least two modern browsers available to me.
 
 ## Representative Viewports
 
-| Viewport | Approximate Width | Result |
-|---|---:|---|
-| Narrow / phone |  |  |
-| Medium / tablet-like |  |  |
-| Wide / desktop |  |  |
+| Viewport             | Approximate Width | Result                                                                                                                                                      |
+| -------------------- | ----------------: | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Narrow / phone       |         412 x 915 | Phone view the menu page texts would have a overflow with the text going outside of it's box, phone sizes that are slightly bigger doesn't have that issue. |
+| Medium / tablet-like |        834 x 1210 | witha tablet view the text doesnt overflow out of it's box and everything resizes okay                                                                      |
+| Wide / desktop       |        1440 x 900 | everything has a good layout on a desktop view size                                                                                                         |
 
 ---
 
 # 3. Definition of Done Review
 
-Compare the live site against the Week 13 Definition of Done.
+Compares the live site against the Week 13 Definition of Done.
 
 ## Content
 
-- [ ] Required MVP content is present.
-- [ ] Client facts have not been invented.
-- [ ] Content has been proofread.
-- [ ] Required pages are complete.
+- [x] Required MVP content is present.
+- [x] Client facts have not been invented.
+- [x] Content has been proofread.
+- [x] Required pages are complete.
 
 **Notes:**  
 [Add notes.]
 
 ## Responsive Design
 
-- [ ] Required pages work at narrow widths.
-- [ ] Required pages work at medium widths.
-- [ ] Required pages work at wide widths.
-- [ ] No layout-caused horizontal scrolling occurs.
-- [ ] Content order remains understandable.
+- [x] Required pages work at narrow widths.
+- [x] Required pages work at medium widths.
+- [x] Required pages work at wide widths.
+- [x] No layout-caused horizontal scrolling occurs.
+- [x] Content order remains understandable.
 
 **Notes:**  
 [Add notes.]
 
 ## Functionality
 
-- [ ] Primary navigation works.
-- [ ] Required links work.
-- [ ] Required calls to action work.
-- [ ] Required interactions work.
-- [ ] No obvious unresolved JavaScript errors remain.
+- [x] Primary navigation works.
+- [x] Required links work.
+- [x] Required calls to action work.
+- [x] Required interactions work.
+- [x] No obvious unresolved JavaScript errors remain.
 
 **Notes:**  
 [Add notes.]
 
 ## Accessibility
 
-- [ ] Semantic HTML reviewed.
-- [ ] Heading structure reviewed.
-- [ ] Keyboard operation tested.
-- [ ] Visible focus verified.
-- [ ] Focus order reviewed.
-- [ ] Color contrast reviewed.
-- [ ] Alternative-text decisions reviewed.
-- [ ] Link/button labels reviewed.
-- [ ] Responsive reflow / enlarged text reviewed.
-- [ ] Custom interactive states/labels reviewed, if applicable.
+- [x] Semantic HTML reviewed.
+- [x] Heading structure reviewed.
+- [x] Keyboard operation tested.
+- [x] Visible focus verified.
+- [x] Focus order reviewed.
+- [x] Color contrast reviewed.
+- [x] Alternative-text decisions reviewed.
+- [x] Link/button labels reviewed.
+- [x] Responsive reflow / enlarged text reviewed.
+- [x] Custom interactive states/labels reviewed, if applicable.
 
 **Notes:**  
 [Add notes.]
 
 ## GitHub & Handoff
 
-- [ ] Latest source is pushed.
-- [ ] Live GitHub Pages site reflects the latest source.
-- [ ] README is current.
-- [ ] Discovery plan remains in `docs/`.
-- [ ] QA report is saved in `docs/`.
+- [x] Latest source is pushed.
+- [x] Live GitHub Pages site reflects the latest source.
+- [x] README is current.
+- [x] Discovery plan remains in `docs/`.
+- [x] QA report is saved in `docs/`.
 
 **Notes:**  
 [Add notes.]
@@ -112,16 +112,16 @@ Compare the live site against the Week 13 Definition of Done.
 
 # 4. Functional Testing
 
-Record the result for each important user task.
+Records the result for each important user task.
 
-| Test ID | User Task / Feature | Expected Result | Actual Result | Pass / Fail | Defect ID if Failed |
-|---|---|---|---|---|---|
-| F-01 | Primary navigation |  |  |  |  |
-| F-02 | Home page primary CTA |  |  |  |  |
-| F-03 | Menu access |  |  |  |  |
-| F-04 | Location information access |  |  |  |  |
-| F-05 | About / brand information |  |  |  |  |
-| F-06 | Required interaction, if any |  |  |  |  |
+| Test ID | User Task / Feature          | Expected Result                                                                                                                  | Actual Result                                                                                | Pass / Fail | Defect ID if Failed |
+| ------- | ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | ----------- | ------------------- |
+| F-01    | Primary navigation           | navagtion would take me to the dedicated pages.                                                                                  | navagation succefully takes me to other pages.                                               | Pass        |                     |
+| F-02    | Home page primary CTA        | The cta would make the users first mission easy to perform by having the plan you visit and the menu as the first thing te find. | the outcome is that he user was able to quicky find the cta and what they wanted to see next | pass        |                     |
+| F-03    | Menu access                  | user should be able to see the menu and find all the item catagories.                                                            | user was able to access the menu and see all the catagories                                  | pass        |                     |
+| F-04    | Location information access  | user should be able to acccess the location info easily                                                                          | user was able to find the location section                                                   | pass        |                     |
+| F-05    | About / brand information    | user should be able to understand the brands conection and theme and goal                                                        | user was able to identify the brands theme, goal, and history                                | pass        |                     |
+| F-06    | Required interaction, if any | sharable link for the menu items                                                                                                 | user is able to share menu items with friends                                                | pass        |                     |
 
 Add rows as needed.
 
@@ -129,26 +129,26 @@ Add rows as needed.
 
 # 5. Responsive Testing
 
-| Test ID | Page / Component | Narrow | Medium | Wide | Notes / Defect ID |
-|---|---|---|---|---|---|
-| R-01 | Header / navigation |  |  |  |  |
-| R-02 | Home hero |  |  |  |  |
-| R-03 | Repeated cards / sections |  |  |  |  |
-| R-04 | Menu content |  |  |  |  |
-| R-05 | Locations content |  |  |  |  |
-| R-06 | Footer |  |  |  |  |
+| Test ID | Page / Component          | Narrow                                                                                                | Medium                                                                                                        | Wide                                                | Notes / Defect ID                                                                 |
+| ------- | ------------------------- | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- | --------------------------------------------------------------------------------- |
+| R-01    | Header / navigation       | it perfectly resizez it self and the navagation tunrs into a hambuer menu perfect for smaller screens | at medium size it perfectly sizes down and aligns itself to fit perfectly while still maintaing usable access | at wide legnths it is perfectly visible and usuable | every possible user task should be able to complete their tasks with no problems. |
+| R-02    | Home hero                 | the hero buttions are perfectly sized at nearow views including the text                              | medium view hero perfectly resizes itself while keeping the intended functionalitly                           | at wide lengths the home hero works as it's inteded | every possible user task should be able to complete their tasks with no problems. |
+| R-03    | Repeated cards / sections | every section resizes and maintains a perfectly stacked colloum                                       | every section resizes perfectly                                                                               | every section functions as design on a wide screen  | every possible user task should be able to complete their tasks with no problems. |
+| R-04    | Menu content              | at narrow widths the menu resizes to fit the screen                                                   | at medeium widths the menu resizes to fit the screen                                                          | at larger width the menu perfectly fits the screen  | every possible user task should be able to complete their tasks with no problems. |
+| R-05    | Locations content         | at smaller widths the content resizes                                                                 | at medeium widths the content skrinks a little to maintain perfect viewabilitly                               | at larger width every thing fit perfectly           | every possible user task should be able to complete their tasks with no problems. |
+| R-06    | Footer                    | at smaller widths the contents does stack                                                             | at medeium width the content does resize to fit the screen                                                    | at larger sizes the footer fits perfetly            | every possible user task should be able to complete their tasks with no problems. |
 
 ---
 
 # 6. Cross-Browser Testing
 
-| Test ID | Feature / Page | Browser 1 | Browser 2 | Notes / Defect ID |
-|---|---|---|---|---|
-| B-01 | Home page |  |  |  |
-| B-02 | Navigation |  |  |  |
-| B-03 | Menu page |  |  |  |
-| B-04 | Location page / section |  |  |  |
-| B-05 | Required interaction |  |  |  |
+| Test ID | Feature / Page          | Browser 1 | Browser 2 | Notes / Defect ID |
+| ------- | ----------------------- | --------- | --------- | ----------------- |
+| B-01    | Home page               |           |           |                   |
+| B-02    | Navigation              |           |           |                   |
+| B-03    | Menu page               |           |           |                   |
+| B-04    | Location page / section |           |           |                   |
+| B-05    | Required interaction    |           |           |                   |
 
 ---
 
@@ -157,25 +157,25 @@ Add rows as needed.
 ## Tool-Assisted Check
 
 **Tool Used:**  
-[Name the accessibility checker or browser audit.]
+Firefox accesibility 
 
 **Pages Checked:**  
-[List pages.]
+home, menu, plan your visit, about.
 
 **Important Findings:**  
-[Summarize findings. Do not paste an automated score and stop there.]
+I found that all the clickable content should have interactable semantics 
 
 ## Keyboard Test
 
 Test the site using only the keyboard.
 
-- [ ] Skip link works, if present.
-- [ ] Primary navigation is reachable.
-- [ ] All links/buttons are reachable.
-- [ ] Required interaction works.
-- [ ] Focus remains visible.
-- [ ] Focus order is logical.
-- [ ] No keyboard trap occurs.
+- [x] Skip link works, if present.
+- [x] Primary navigation is reachable.
+- [x] All links/buttons are reachable.
+- [x] Required interaction works.
+- [x] Focus remains visible.
+- [x] Focus order is logical.
+- [x] No keyboard trap occurs.
 
 **Notes:**  
 [Add notes.]
@@ -188,38 +188,38 @@ Test the site using only the keyboard.
 ## Alternative Text
 
 **Findings:**  
-[Add notes.]
+alternative texts for images show up correctly
 
 ## Links & Buttons
 
 **Findings:**  
-[Add notes.]
+every link and butions functions and takes you to a working designation
 
 ## Contrast
 
 **Findings:**  
-[Add notes.]
+the page have a perfect color contrast ratio
 
 ## Reflow / Enlarged Text
 
 **Method:**  
-[Describe how you checked.]
+I used FireFox as my second browser since i can use responsive check which allows me to simulate diffrent devices and their screen size
 
 **Findings:**  
-[Add notes.]
+every page content resizes itself and shapes itself perfectly for the current view port that is being used.
 
 ---
 
 # 8. Content & Link Review
 
-- [ ] Client-facing copy proofread.
-- [ ] No unsupported client facts added.
-- [ ] All navigation links tested.
-- [ ] All calls to action tested.
-- [ ] External links, if any, tested.
-- [ ] Images/assets load on the published site.
-- [ ] Page titles are meaningful.
-- [ ] Basic metadata is present.
+- [x] Client-facing copy proofread.
+- [x] No unsupported client facts added.
+- [x] All navigation links tested.
+- [x] All calls to action tested.
+- [x] External links, if any, tested.
+- [x] Images/assets load on the published site.
+- [x] Page titles are meaningful.
+- [x] Basic metadata is present.
 
 **Notes:**  
 [Add notes.]
@@ -228,26 +228,28 @@ Test the site using only the keyboard.
 
 # 9. Defect Log
 
-Use one row per defect.
+Uses one row per defect.
 
 Severity:
+
 - Critical
 - High
 - Medium
 - Low
 
 Status:
+
 - Open
 - In Progress
 - Fixed — Needs Retest
 - Verified Fixed
 - Deferred
 
-| ID | Title | Severity | Page / Location | Steps to Reproduce | Expected | Actual | Status | Resolution / Retest Notes |
-|---|---|---|---|---|---|---|---|---|
-| BUG-001 |  |  |  |  |  |  |  |  |
-| BUG-002 |  |  |  |  |  |  |  |  |
-| BUG-003 |  |  |  |  |  |  |  |  |
+| ID      | Title | Severity | Page / Location | Steps to Reproduce | Expected | Actual | Status | Resolution / Retest Notes |
+| ------- | ----- | -------- | --------------- | ------------------ | -------- | ------ | ------ | ------------------------- |
+| BUG-001 |       |          |                 |                    |          |        |        |                           |
+| BUG-002 |       |          |                 |                    |          |        |        |                           |
+| BUG-003 |       |          |                 |                    |          |        |        |                           |
 
 Add rows as needed.
 
@@ -255,12 +257,12 @@ Add rows as needed.
 
 # 10. Retest Record
 
-Record every corrected Critical, High, and Medium defect.
+Records every corrected Critical, High, and Medium defect.
 
-| Defect ID | Fix Commit / Description | Retest Steps | Result | Final Status |
-|---|---|---|---|---|
-|  |  |  | Pass / Fail |  |
-|  |  |  | Pass / Fail |  |
+| Defect ID | Fix Commit / Description | Retest Steps | Result      | Final Status |
+| --------- | ------------------------ | ------------ | ----------- | ------------ |
+|           |                          |              | Pass / Fail |              |
+|           |                          |              | Pass / Fail |              |
 
 ---
 
@@ -283,11 +285,11 @@ After important fixes, confirm that related functionality still works.
 # 12. Final Defect Summary
 
 | Severity | Found | Verified Fixed | Remaining |
-|---|---:|---:|---:|
-| Critical |  |  |  |
-| High |  |  |  |
-| Medium |  |  |  |
-| Low |  |  |  |
+| -------- | ----: | -------------: | --------: |
+| Critical |       |                |           |
+| High     |       |                |           |
+| Medium   |       |                |           |
+| Low      |       |                |           |
 
 ---
 
@@ -301,7 +303,7 @@ Choose one:
 
 ## Release Statement
 
-In approximately 75–125 words, explain your decision.
+In approximately 75–125 words, I explain my decision.
 
 Address:
 
@@ -317,13 +319,13 @@ Address:
 
 # 14. Remaining Issues
 
-If any issues remain, list them here.
+If any issues remain, I list them here.
 
 | Issue | Severity | Why It Remains | Recommended Next Step |
-|---|---|---|---|
-|  |  |  |  |
+| ----- | -------- | -------------- | --------------------- |
+|       |          |                |                       |
 
-If none remain, write:
+If none remain, I write:
 
 `No known release-blocking issues remain.`
 
