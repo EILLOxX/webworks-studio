@@ -136,3 +136,10 @@ Before submitting:
 - [x] Backlog status is current.
 - [x] The published GitHub Pages site works.
 - [x] Known issues are documented above.
+
+
+# week 15 
+- live release-candidate URL;
+- link to `docs/qa-report.md`;
+- final release status;
+- any remaining known issues.
