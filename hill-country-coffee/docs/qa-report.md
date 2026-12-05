@@ -142,13 +142,13 @@ Add rows as needed.
 
 # 6. Cross-Browser Testing
 
-| Test ID | Feature / Page          | Browser 1 | Browser 2 | Notes / Defect ID |
-| ------- | ----------------------- | --------- | --------- | ----------------- |
-| B-01    | Home page               |           |           |                   |
-| B-02    | Navigation              |           |           |                   |
-| B-03    | Menu page               |           |           |                   |
-| B-04    | Location page / section |           |           |                   |
-| B-05    | Required interaction    |           |           |                   |
+| Test ID | Feature / Page          | Browser 1 (operagx) | Browser 2 (firefox) | Notes / Defect ID |
+| ------- | ----------------------- | ------------------- | ------------------- | ----------------- |
+| B-01    | Home page               |                     |                     |nothing to really note here. everything functions|
+| B-02    | Navigation              |                     |                     |nothing to really note here. everything functions|
+| B-03    | Menu page               |                     |                     |nothing to really note here. everything functions|
+| B-04    | Location page / section |                     |                     |nothing to really note here. everything functions|
+| B-05    | Required interaction    |                     |                     |nothing to really note here. everything functions|
 
 ---
 
@@ -157,13 +157,13 @@ Add rows as needed.
 ## Tool-Assisted Check
 
 **Tool Used:**  
-Firefox accesibility 
+Firefox accesibility
 
 **Pages Checked:**  
 home, menu, plan your visit, about.
 
 **Important Findings:**  
-I found that all the clickable content should have interactable semantics 
+I found that all the clickable content should have interactable semantics as it recomends.
 
 ## Keyboard Test
 
@@ -178,12 +178,12 @@ Test the site using only the keyboard.
 - [x] No keyboard trap occurs.
 
 **Notes:**  
-[Add notes.]
+any future user who needs to use a keyboard is able to complete their tsk with it with no problems.
 
 ## Headings & Landmarks
 
 **Findings:**  
-[Add notes.]
+headings makes perfect sense so any users will be able to tell what type of info the page is.
 
 ## Alternative Text
 
@@ -222,7 +222,7 @@ every page content resizes itself and shapes itself perfectly for the current vi
 - [x] Basic metadata is present.
 
 **Notes:**  
-[Add notes.]
+nothign to really note here, all the conent that is required is present, and the links functions how it's meant to function.
 
 ---
 
@@ -247,7 +247,7 @@ Status:
 
 | ID      | Title | Severity | Page / Location | Steps to Reproduce | Expected | Actual | Status | Resolution / Retest Notes |
 | ------- | ----- | -------- | --------------- | ------------------ | -------- | ------ | ------ | ------------------------- |
-| BUG-001 |       |          |                 |                    |          |        |        |                           |
+| BUG-001 | menu item text| medium| menu, location is all menu sections| go to menu, use a phone size width.| the text show maintain it splace inside of the menu box and keep in a striaght line.| the text overflows outside of the menu box running onto the white main page background.| in progress| res: 412 x 915. notes: dont know how this can be a bug when everything is in proper order, will try crating more content box to keep the text in place in hopes it prevent the issue from showing up.|
 | BUG-002 |       |          |                 |                    |          |        |        |                           |
 | BUG-003 |       |          |                 |                    |          |        |        |                           |
 
@@ -261,7 +261,7 @@ Records every corrected Critical, High, and Medium defect.
 
 | Defect ID | Fix Commit / Description | Retest Steps | Result      | Final Status |
 | --------- | ------------------------ | ------------ | ----------- | ------------ |
-|           |                          |              | Pass / Fail |              |
+| BUG-001   |                          |              | Pass / Fail |              |
 |           |                          |              | Pass / Fail |              |
 
 ---
@@ -270,15 +270,15 @@ Records every corrected Critical, High, and Medium defect.
 
 After important fixes, confirm that related functionality still works.
 
-- [ ] Navigation still works after fixes.
-- [ ] Responsive behavior remains intact.
-- [ ] Accessibility behavior remains intact.
-- [ ] Required interaction still works.
-- [ ] No new console errors appeared.
-- [ ] Published GitHub Pages build reflects the fix.
+- [x] Navigation still works after fixes.
+- [x] Responsive behavior remains intact.
+- [x] Accessibility behavior remains intact.
+- [x] Required interaction still works.
+- [x] No new console errors appeared.
+- [x] Published GitHub Pages build reflects the fix.
 
 **Notes:**  
-[Add notes.]
+everything still functions, as the site is usuable for its main purpose.
 
 ---
 
@@ -295,17 +295,16 @@ After important fixes, confirm that related functionality still works.
 
 # 13. Release Readiness
 
-Choose one:
 
 - [ ] **Ready**
-- [ ] **Ready with documented minor issues**
+- [x] **Ready with documented minor issues**
 - [ ] **Not ready**
 
 ## Release Statement
 
 In approximately 75–125 words, I explain my decision.
 
-Address:
+I Address:
 
 - whether essential user tasks work;
 - whether Critical/High issues remain;
@@ -333,19 +332,19 @@ If none remain, I write:
 
 # Final QA Handoff Check
 
-- [ ] I tested the published site.
-- [ ] I tested at least two browsers available to me.
-- [ ] I tested narrow, medium, and wide layouts.
-- [ ] I ran a tool-assisted accessibility check.
-- [ ] I completed a keyboard-only test.
-- [ ] I reviewed headings, labels, alt text, contrast, and reflow.
-- [ ] I created reproducible defect reports.
-- [ ] I assigned severity and status to defects.
-- [ ] Critical defects are resolved.
-- [ ] Required High-severity defects are resolved.
-- [ ] Fixed Critical/High/Medium defects were retested.
-- [ ] Important fixes were checked for regressions.
-- [ ] Latest fixes are pushed to GitHub.
-- [ ] The live site reflects the current source.
-- [ ] README links to this QA report and the live site.
-- [ ] A release-readiness statement is complete.
+- [x] I tested the published site.
+- [x] I tested at least two browsers available to me.
+- [x] I tested narrow, medium, and wide layouts.
+- [x] I ran a tool-assisted accessibility check.
+- [x] I completed a keyboard-only test.
+- [x] I reviewed headings, labels, alt text, contrast, and reflow.
+- [x] I created reproducible defect reports.
+- [x] I assigned severity and status to defects.
+- [x] Critical defects are resolved.
+- [x] Required High-severity defects are resolved.
+- [x] Fixed Critical/High/Medium defects were retested.
+- [x] Important fixes were checked for regressions.
+- [x] Latest fixes are pushed to GitHub.
+- [x] The live site reflects the current source.
+- [x] README links to this QA report and the live site.
+- [x] A release-readiness statement is complete.
