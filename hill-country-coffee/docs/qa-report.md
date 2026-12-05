@@ -142,13 +142,13 @@ Add rows as needed.
 
 # 6. Cross-Browser Testing
 
-| Test ID | Feature / Page          | Browser 1 (operagx) | Browser 2 (firefox) | Notes / Defect ID |
-| ------- | ----------------------- | ------------------- | ------------------- | ----------------- |
-| B-01    | Home page               |                     |                     |nothing to really note here. everything functions|
-| B-02    | Navigation              |                     |                     |nothing to really note here. everything functions|
-| B-03    | Menu page               |                     |                     |nothing to really note here. everything functions|
-| B-04    | Location page / section |                     |                     |nothing to really note here. everything functions|
-| B-05    | Required interaction    |                     |                     |nothing to really note here. everything functions|
+| Test ID | Feature / Page          | Browser 1 (operagx) | Browser 2 (firefox) | Notes / Defect ID                                 |
+| ------- | ----------------------- | ------------------- | ------------------- | ------------------------------------------------- |
+| B-01    | Home page               |                     |                     | nothing to really note here. everything functions |
+| B-02    | Navigation              |                     |                     | nothing to really note here. everything functions |
+| B-03    | Menu page               |                     |                     | nothing to really note here. everything functions |
+| B-04    | Location page / section |                     |                     | nothing to really note here. everything functions |
+| B-05    | Required interaction    |                     |                     | nothing to really note here. everything functions |
 
 ---
 
@@ -245,11 +245,11 @@ Status:
 - Verified Fixed
 - Deferred
 
-| ID      | Title | Severity | Page / Location | Steps to Reproduce | Expected | Actual | Status | Resolution / Retest Notes |
-| ------- | ----- | -------- | --------------- | ------------------ | -------- | ------ | ------ | ------------------------- |
-| BUG-001 | menu item text| medium| menu, location is all menu sections| go to menu, use a phone size width.| the text show maintain it splace inside of the menu box and keep in a striaght line.| the text overflows outside of the menu box running onto the white main page background.| in progress| res: 412 x 915. notes: dont know how this can be a bug when everything is in proper order, will try crating more content box to keep the text in place in hopes it prevent the issue from showing up.|
-| BUG-002 |       |          |                 |                    |          |        |        |                           |
-| BUG-003 |       |          |                 |                    |          |        |        |                           |
+| ID      | Title          | Severity | Page / Location                     | Steps to Reproduce                  | Expected                                                                             | Actual                                                                                  | Status      | Resolution / Retest Notes                                                                                                                                                                             |
+| ------- | -------------- | -------- | ----------------------------------- | ----------------------------------- | ------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------- | ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| BUG-001 | menu item text | medium   | menu, location is all menu sections | go to menu, use a phone size width. | the text show maintain it splace inside of the menu box and keep in a striaght line. | the text overflows outside of the menu box running onto the white main page background. | in progress | res: 412 x 915. notes: dont know how this can be a bug when everything is in proper order, will try crating more content box to keep the text in place in hopes it prevent the issue from showing up. |
+| BUG-002 |                |          |                                     |                                     |                                                                                      |                                                                                         |             |                                                                                                                                                                                                       |
+| BUG-003 |                |          |                                     |                                     |                                                                                      |                                                                                         |             |                                                                                                                                                                                                       |
 
 Add rows as needed.
 
@@ -259,10 +259,10 @@ Add rows as needed.
 
 Records every corrected Critical, High, and Medium defect.
 
-| Defect ID | Fix Commit / Description | Retest Steps | Result      | Final Status |
-| --------- | ------------------------ | ------------ | ----------- | ------------ |
-| BUG-001   |                          |              | Pass / Fail |              |
-|           |                          |              | Pass / Fail |              |
+| Defect ID | Fix Commit / Description                                                                                      | Retest Steps                                                                             | Result      | Final Status |
+| --------- | ------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ----------- | ------------ |
+| BUG-001   | went back into word press added a color backgroud with padding for the items in the menu to fix the overflow. | menu page, phone width, and look at the menu content item sections for overflowing text. | Fail        | In progress  |
+|           |                                                                                                               |                                                                                          | Pass / Fail |              |
 
 ---
 
@@ -284,17 +284,16 @@ everything still functions, as the site is usuable for its main purpose.
 
 # 12. Final Defect Summary
 
-| Severity | Found | Verified Fixed | Remaining |
-| -------- | ----: | -------------: | --------: |
-| Critical |       |                |           |
-| High     |       |                |           |
-| Medium   |       |                |           |
-| Low      |       |                |           |
+| Severity |           Found | Verified Fixed | Remaining |
+| -------- | --------------: | -------------: | --------: |
+| Critical |                 |                |           |
+| High     |                 |                |           |
+| Medium   | menu text items |                |           |
+| Low      |                 |                |           |
 
 ---
 
 # 13. Release Readiness
-
 
 - [ ] **Ready**
 - [x] **Ready with documented minor issues**
@@ -312,7 +311,7 @@ I Address:
 - whether remaining issues materially affect release;
 - what, if anything, should happen next.
 
-[Write your release statement here.]
+For the website Country Hill Coffee tthe users are able to complete their main tasks just fine, every accessibilty requirements are present and function, the only issue that is present that when on a 412 x 915 decive or smaller the menu item list text does overflow onto the other background, which the problem doesn't make the user task unable to be completed so it doesnt really affect the site being released. what should happen next is to get a second look of eyes and a second oppion.
 
 ---
 
@@ -320,9 +319,9 @@ I Address:
 
 If any issues remain, I list them here.
 
-| Issue | Severity | Why It Remains | Recommended Next Step |
-| ----- | -------- | -------------- | --------------------- |
-|       |          |                |                       |
+| Issue           | Severity | Why It Remains                                   | Recommended Next Step                         |
+| --------------- | -------- | ------------------------------------------------ | --------------------------------------------- |
+| menu text items | medeium  | can't find a soulution on how it should be fixed | get a second look of eyes and a second oppion |
 
 If none remain, I write:
 
